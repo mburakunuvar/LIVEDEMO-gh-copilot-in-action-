@@ -29,7 +29,7 @@
       font-size: 2rem;
     }
     p {
-      color: #8b949e;
+      color: #b1bac4;
       line-height: 1.6;
       margin-bottom: 1.25rem;
     }
@@ -54,7 +54,6 @@
     a.link:hover,
     a.link:focus {
       text-decoration: underline;
-      outline: none;
     }
     .home-link {
       display: inline-block;
@@ -71,14 +70,29 @@
     .home-link:focus {
       background: #30363d;
       border-color: #58a6ff;
-      outline: none;
+    }
+    a:focus-visible { outline: 3px solid #f0c674; outline-offset: 3px; }
+    @media (max-width: 480px) {
+      body { padding: 1rem; }
+      .container { padding: 1.25rem; }
+      h1 { font-size: 1.7rem; }
     }
   </style>
 </head>
 <body>
   <main class="container">
     <h1>GH Copilot Code Review</h1>
-    <p>Explore GitHub Copilot code review and the developer's role in evaluating its suggestions.</p>
+    <p>Copilot code review helps developers find potential problems and improve changes, while people remain responsible for the final review.</p>
+
+    <section class="card">
+      <h2>Feedback on your changes</h2>
+      <p>Copilot can review pull request changes in any programming language, gather repository context, and provide feedback about potential issues with suggested fixes. A review can be requested on GitHub, and repositories can also configure automatic reviews.</p>
+    </section>
+
+    <section class="card">
+      <h2>Keep a human in the loop</h2>
+      <p>Examine each suggestion against the intended behavior and surrounding code, then accept, adapt, or dismiss it. Run appropriate checks and seek human review before merging: Copilot can miss issues or offer incorrect suggestions.</p>
+    </section>
 
     <section class="card" aria-label="Official code review reference">
       <h2>Official overview</h2>

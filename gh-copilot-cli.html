@@ -29,7 +29,7 @@
       font-size: 2rem;
     }
     p {
-      color: #8b949e;
+      color: #b1bac4;
       line-height: 1.6;
       margin-bottom: 1.25rem;
     }
@@ -54,7 +54,6 @@
     a.link:hover,
     a.link:focus {
       text-decoration: underline;
-      outline: none;
     }
     .home-link {
       display: inline-block;
@@ -71,14 +70,24 @@
     .home-link:focus {
       background: #30363d;
       border-color: #58a6ff;
-      outline: none;
+    }
+    a:focus-visible { outline: 3px solid #f0c674; outline-offset: 3px; }
+    @media (max-width: 480px) {
+      body { padding: 1rem; }
+      .container { padding: 1.25rem; }
+      h1 { font-size: 1.7rem; }
     }
   </style>
 </head>
 <body>
   <main class="container">
     <h1>GH Copilot CLI</h1>
-    <p>Use Copilot from the terminal to automate tasks, generate commands, and integrate AI into shell-based workflows.</p>
+    <p>Use Copilot directly from your terminal to investigate code and work on development tasks.</p>
+
+    <section class="card">
+      <h2>A terminal workflow</h2>
+      <p>After installing the CLI, open a trusted project folder and run <code>copilot</code>. Sign in if prompted, then ask a question or describe a task such as fixing a bug. Review permission requests for tools that modify or execute files, and inspect the resulting changes and checks.</p>
+    </section>
 
     <section class="card" aria-label="Official CLI reference">
       <h2>Official reference</h2>

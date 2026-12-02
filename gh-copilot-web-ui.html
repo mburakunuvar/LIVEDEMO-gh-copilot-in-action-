@@ -29,7 +29,7 @@
       font-size: 2rem;
     }
     p {
-      color: #8b949e;
+      color: #b1bac4;
       line-height: 1.6;
       margin-bottom: 1.25rem;
     }
@@ -54,7 +54,6 @@
     a.link:hover,
     a.link:focus {
       text-decoration: underline;
-      outline: none;
     }
     .home-link {
       display: inline-block;
@@ -71,7 +70,12 @@
     .home-link:focus {
       background: #30363d;
       border-color: #58a6ff;
-      outline: none;
+    }
+    a:focus-visible { outline: 3px solid #f0c674; outline-offset: 3px; }
+    @media (max-width: 480px) {
+      body { padding: 1rem; }
+      .container { padding: 1.25rem; }
+      h1 { font-size: 1.7rem; }
     }
   </style>
 </head>
@@ -82,12 +86,14 @@
 
     <section class="card" aria-label="Official cloud agent reference">
       <h2>Cloud agent</h2>
+      <p>Delegate a repository task from GitHub to Copilot in a cloud environment. It can investigate, edit files, and run tests in the background; you can review its proposed changes and request refinements before creating a pull request.</p>
       <a class="link" href="https://docs.github.com/en/copilot/concepts/agents/cloud-agent/about-cloud-agent" target="_blank" rel="noopener noreferrer">About GitHub Copilot cloud agent</a>
     </section>
 
     <section class="card" aria-label="Official code review reference">
       <h2>Code review</h2>
-      <a class="link" href="https://docs.github.com/en/copilot/concepts/agents/code-review" target="_blank" rel="noopener noreferrer">About GitHub Copilot code review</a>
+      <p>Request a Copilot review of a pull request to surface potential issues and suggested fixes. Evaluate the feedback and changes yourself alongside human review.</p>
+      <a class="link" href="https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review" target="_blank" rel="noopener noreferrer">About GitHub Copilot code review</a>
     </section>
 
     <a class="home-link" href="index.html">Back to Home</a>
